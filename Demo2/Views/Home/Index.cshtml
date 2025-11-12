@@ -1,0 +1,33 @@
+﻿@model IEnumerable<Product>
+
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Home Page";
+}
+<h1>Welcome Home</h1>
+
+<h2>Products Table</h2>
+
+<p>Total Products: @Model.Count()</p> 
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Product Id</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Category</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td>@p.Id</td>
+                <td>@p.Name</td>
+                <td>@p.Price</td>
+                <td>@p.Category?.Name</td>
+            </tr>
+        }
+    </tbody>
+</table>

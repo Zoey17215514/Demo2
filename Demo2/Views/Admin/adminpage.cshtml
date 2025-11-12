@@ -1,0 +1,14 @@
+﻿@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Admin Panel";
+}
+
+<div class="container text-center mt-5">
+    <h1 class="display-5 fw-bold text-warning">Admin Dashboard</h1>
+    <p class="lead">Manage users, settings, and system data from here.</p>
+
+    <div class="mt-4">
+        <a class="btn btn-primary" asp-controller="Users" asp-action="Index">Manage Users</a>
+        <a class="btn btn-secondary" asp-controller="Settings" asp-action="Index">System Settings</a>
+    </div>
+</div>

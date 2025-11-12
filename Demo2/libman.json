@@ -1,0 +1,13 @@
+{
+  "version": "3.0",
+  "defaultProvider": "cdnjs",
+  "destination": "wwwroot/js/jquery/",
+  "libraries": [
+    {
+      "library": "jquery@3.7.1",
+      "files": [
+        "jquery.min.js"
+      ]
+    }
+  ]
+}
